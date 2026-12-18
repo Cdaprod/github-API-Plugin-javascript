@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 To create an API plugin script that you can use across multiple projects, we'll use Node.js and a package called `octokit/rest.js`, which is a client library for the GitHub API.
 
 First, you'll need to install the `@octokit/rest` package with npm by running `npm install @octokit/rest`.
